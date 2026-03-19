@@ -1,0 +1,7 @@
+[project]
+name = "testung_"
+description = "lizenz etc."
+version = "0.1.0"
+
+[settings]
+debug = false
